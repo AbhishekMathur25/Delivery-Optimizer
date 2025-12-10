@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Streamlit
+.streamlit/
+# But we might want config.toml if it has theme, but secrets.toml MUST be ignored.
+.streamlit/secrets.toml
+
+# Databases
+*.db
+
+# VS Code
+.vscode/

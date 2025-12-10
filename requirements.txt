@@ -1,0 +1,6 @@
+streamlit
+openrouteservice
+folium
+streamlit-folium
+pandas
+python-dotenv
